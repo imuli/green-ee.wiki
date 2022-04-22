@@ -42,6 +42,7 @@ Made for OHS 2022. A starting point – not exhaustive. Suggestions welcome!
 Everything designed for repair is also designed for learning!
 * Design for repair:
     * Modularity
+		  * [Open Structures](https://openstructures.net) is focused on architectural designs, but their general principles are excellent for making parts interconnect, especially their [grid](https://openstructures.net/sites/default/files/2019-08/os_manual_4.3.pdf).
     * Fasteners instead of glue
     * Commonly available parts
     * Clear cases?
